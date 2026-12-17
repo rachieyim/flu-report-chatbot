@@ -1,0 +1,4 @@
+chromadb
+pypdf
+google-genai
+tokenizers<1.0
